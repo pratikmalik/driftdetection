@@ -1,5 +1,9 @@
 # Customer Churn Model Monitoring & Data Drift Detection
+## 🚀 Live Demo
 
+Check out the live interactive dashboard deployed on Streamlit Community Cloud:  
+👉 **[Launch Model Monitoring & Drift Detection App](https://driftdetection-abc.streamlit.app/)**
+ 
 An end-to-end MLOps monitoring pipeline that tracks production model performance, detects covariate data drift using **Evidently**, triggers degradation alerts, and provides an interactive **Streamlit** dashboard.
 
 ## Features
